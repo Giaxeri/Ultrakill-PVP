@@ -1,5 +1,22 @@
 # Changelog
 
+## V-1.0.1
+
+Plays with V-1.0, V-0.9 and V-0.9.1.
+
+Coins:
+- Coins only go for players on the shooter's screen.
+- Coin warning: when someone's coin is about to fire and can hit you, a gold ring shows where it is, or a mark at the
+  edge of the screen if you aren't looking at it.
+- Both are on by default; the host can turn them off in PVP OPTIONS > RULES.
+
+MOD CHECK:
+- Tick or untick any mod in the list to turn it on or off (it applies when the game starts again). Mods you turned off
+  stay in the list, so you can turn them back on.
+
+Fixed:
+- In a WHIPLASH CLASH only one key counts, so mashing two keys (or the mouse wheel) no longer gives an edge.
+
 ## V-1.0
 
 Plays with V-0.9 and V-0.9.1.

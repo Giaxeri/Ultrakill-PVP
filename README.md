@@ -19,8 +19,9 @@ Everyone in a lobby needs the same version. When there's a new one, the game tel
 installs it for you, GITHUB opens the download page if you'd rather do it by hand, and DISCORD opens the server.
 
 Mods that change health, movement, weapons, damage, parries or the game speed can't be used in PVP. When you press
-PVP the game lists them; turn them off in your mod manager (or take their files out of BepInEx) and restart the game.
-Visual mods are fine. The mod never changes or deletes other mods' files.
+PVP the game lists them: untick the ones in red and restart the game (or turn them off in your mod manager). Visual
+mods are fine. Unticking a mod only adds `.pvp-off` to the end of its file's name, and ticking it takes that off again;
+the mod never touches other mods' files on its own and never deletes them.
 
 ## Lobbies
 
@@ -110,7 +111,7 @@ https://discord.gg/MtmMgxhCC Feedback received!
 | F10 | Freeze the mirror dummy |
 | F11 | Sparring: the mirror dummy's projectiles hurt you |
 | Punch right before a hit | Parry (Feedbacker; the Knuckleblaster only with KNUCKLEBLASTER PARRY on in PVP OPTIONS) |
-| Mash whiplash | Win a whiplash clash (an extra key or mouse button can be set in OPTIONS > PVP CONTROLS) |
+| Mash whiplash | Win a whiplash clash (an extra key or mouse button can be set in OPTIONS > PVP CONTROLS; in each clash only the first one you press counts) |
 | 1-5, 0 | Music vote (ARMS RACE, CORE TAG): 1-4 a song, 5 REROLL, 0 no music |
 | Left / Right, mouse wheel | Lobby page: turn the maps carousel (or click a map, or the small pictures under it) |
 | Hold jump at a wall | WALL RUN, when it is on (CORE TAG, or if the host turns it on) |
